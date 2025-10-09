@@ -1,5 +1,3 @@
-import content from './content.js';
-import projects from './projects.js';
 
 const myNav = document.getElementById('navlinks');
 const myHeader = document.getElementById('posheader');
