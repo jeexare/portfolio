@@ -2,11 +2,11 @@ import { useEffect, useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 
 const textEng = [
-  { content: "Developer,", className: "pop-grad font-semibold font-space" },
+  { content: "Developer,", className: "space-grad font-semibold font-space" },
   { content: "designer,", className: "pop-grad font-semibold font-space" },
   { content: "and", className: "" },
   { content: "curious", className: "" },
-  { content: "human", className: "" },
+  { content: "mind", className: "" },
   { content: "exploring", className: "" },
   { content: "how", className: "" },
   { content: "technologies", className: "" },
@@ -17,7 +17,7 @@ const textEng = [
 ];
 
 const textSpa = [
-  { content: "Desarrolladora,", className: "pop-grad font-semibold font-space" },
+  { content: "Desarrolladora,", className: "space-grad font-semibold font-space" },
   { content: "diseñadora", className: "pop-grad font-semibold font-space" },
   { content: "y", className: "" },
   { content: "mente", className: "" },
