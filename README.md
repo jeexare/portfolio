@@ -1,23 +1,44 @@
 # Portfolio
 
-A bilingual (English/Spanish) personal portfolio showcasing my projects, skills, and contact information. Built with a focus on minimalist design, responsive layout, and smooth animations.
+[![Live Site](https://img.shields.io/badge/Live%20Site-gabrielarubio.dev-blue?style=flat-square)](https://www.gabrielarubio.dev/) ![License](https://img.shields.io/badge/License-MIT-red.svg)
+
+A bilingual (English / Español) **personal portfolio website** built to showcase my projects, skills, and contact information.  
+This project also serves as a playground to experiment with modern front-end techniques and responsive design.
 
 ## Features
 
-- **Language Toggle:** Seamlessly switch between English and Spanish.
-- **Dark/Light Mode:** User preference is saved using `localStorage`.
-- **Animated Header:** Dynamic text animations using `AOS` (Animate On Scroll).
-- **Responsive Design:** Optimized for various screen sizes.
-- **Project Showcase:** Interactive project cards with hover effects.
-- **Contact Section:** Direct links for easy communication.
+- **Language Toggle** — Switch between **English and Spanish**
+- **Dark / Light Mode** — Preferences stored with `localStorage`
+- **Animated UI** — Scroll-based animations via **AOS (Animate On Scroll)**
+- **Responsive Design** — Optimized layouts across all screen sizes
+- **Project Showcase** — Interactive cards with hover and fade effects
+- **Contact Section** — Direct access to email and social links
 
 ## Tech Stack
 
-- **HTML5** & **CSS3**: Semantic structure and modern styling.
-- **JavaScript (ES6+)**: Interactive functionalities and DOM manipulation.
-- **AOS Library**: For scroll-based animations.
-- **Responsive Design**: Media queries for adaptability across devices.
+| Layer | Technologies / Tools |
+|-------|------------------------|
+| **Markup & Styling** | HTML5, TailwindCSS |
+| **Interactivity** | React |
+| **Animations** | FramerMotion |
+| **Design** | Responsive & accessible layout |
+| **Persistence** | `localStorage` for theme & language |
 
-## 📄 License
+## Project Structure
+```
+├── public/ # Static assets (images, icons, etc.)
+├── src/ # Source code (HTML, CSS, JS)
+├── components/ # Reusable UI components
+├── data/ # JSON / config files (e.g., project info)
+├── dist/ # Production build output
+├── package.json
+├── vite.config.js
+└── README.md
+```
 
-This project is licensed under the [MIT License](LICENSE).
+## Roadmap / Future Improvements
+- Add project filtering or tags
+- Include a blog / article section
+- Improve accessibility (ARIA roles, keyboard navigation)
+- Add a contact form (email API integration)
+- Enhance animations and transitions
