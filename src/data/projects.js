@@ -10,36 +10,36 @@ export const projects = [
     "slug": "study-room",
     "desc": "Audit, interviews and a mobile-first redesign of the library booking flow."
   },
-  {
-    "name": "AI hiring decision study",
-    "stack": "React · TypeScript · Retool",
-    "date": "2026",
-    "kind": "research",
-    "slug": "hiring-study",
-    "desc": "Platform and data analysis for a study on AI recommendations."
-  },
-  {
-    "name": "Set visualization study",
-    "stack": "Figma · study design",
-    "date": "2026",
-    "kind": "research",
-    "slug": "set-vis",
-    "desc": "Four techniques, 12 tasks, one question: which works best?"
-  },
-  {
-    "name": "The Fox Group site audit",
-    "stack": "Lighthouse · WAVE · GTmetrix",
-    "date": "Fox Group",
-    "kind": "ux",
-    "desc": "Why a well-known architecture firm’s website wasn’t showing it, and what to fix first."
-  },
-  {
-    "name": "Sounds About Right?",
-    "stack": "Research proposal · NHANES",
-    "date": "2026",
-    "kind": "research",
-    "desc": "Does how people rate their own hearing predict cognition as well as an audiogram?"
-  },
+    // {
+    //     "name": "AI hiring decision study",
+    //     "stack": "React · TypeScript · Retool",
+    //     "date": "2026",
+    //     "kind": "research",
+    //     "slug": "hiring-study",
+    //     "desc": "Platform and data analysis for a study on AI recommendations."
+    // },
+//   {
+//     "name": "Set visualization study",
+//     "stack": "Figma · study design",
+//     "date": "2026",
+//     "kind": "research",
+//     "slug": "set-vis",
+//     "desc": "Four techniques, 12 tasks, one question: which works best?"
+//   },
+    //   {
+    //     "name": "The Fox Group site audit",
+    //     "stack": "Lighthouse · WAVE · GTmetrix",
+    //     "date": "Fox Group",
+    //     "kind": "ux",
+    //     "desc": "Why a well-known architecture firm’s website wasn’t showing it, and what to fix first."
+    //   },
+//   {
+//     "name": "Sounds About Right?",
+//     "stack": "Research proposal · NHANES",
+//     "date": "2026",
+//     "kind": "research",
+//     "desc": "Does how people rate their own hearing predict cognition as well as an audiogram?"
+//   },
   {
     "name": "StudyMaxxing",
     "stack": "C++ · Qt · Box2D",
@@ -89,27 +89,27 @@ export const projects = [
     "kind": "code",
     "desc": "Android app that pulls recipes from the Spoonacular API."
   },
-  {
-    "name": "Portfolio v1",
-    "stack": "React · Next.js · Tailwind",
-    "date": "Jul 2025",
-    "kind": "code",
-    "desc": "My first portfolio, deployed on Vercel."
-  },
-  {
-    "name": "Camp Half-Blood Quiz",
-    "stack": "React · Tailwind",
-    "date": "May 2025",
-    "kind": "code",
-    "desc": "JSON-driven quiz logic, responsive UI."
-  },
-  {
-    "name": "Ink & Ember",
-    "stack": "React · Tailwind · Photoshop",
-    "date": "May 2025",
-    "kind": "code",
-    "desc": "A fictional business site with custom graphics."
-  },
+//   {
+//     "name": "Portfolio v1",
+//     "stack": "React · Next.js · Tailwind",
+//     "date": "Jul 2025",
+//     "kind": "code",
+//     "desc": "My first portfolio, deployed on Vercel."
+//   },
+//   {
+//     "name": "Camp Half-Blood Quiz",
+//     "stack": "React · Tailwind",
+//     "date": "May 2025",
+//     "kind": "code",
+//     "desc": "JSON-driven quiz logic, responsive UI."
+//   },
+//   {
+//     "name": "Ink & Ember",
+//     "stack": "React · Tailwind · Photoshop",
+//     "date": "May 2025",
+//     "kind": "code",
+//     "desc": "A fictional business site with custom graphics."
+//   },
   {
     "name": "TINYRPG",
     "stack": "HTML · CSS · JS · PHP",
@@ -127,11 +127,11 @@ export const projects = [
 ]
 
 export const experience = [
-  {
-    "role": "Undergraduate Researcher",
-    "meta": "SCI Institute · Jan 2026–now",
-    "desc": "Visualization studies in Revisit, Figma stimuli."
-  },
+//   {
+//     "role": "Undergraduate Researcher",
+//     "meta": "SCI Institute · Jan 2026–now",
+//     "desc": "Visualization studies in Revisit, Figma stimuli."
+//   },
   {
     "role": "Web Accessibility Intern",
     "meta": "University of Utah · Oct 2025–now",
@@ -180,6 +180,118 @@ export const skills = [
   "WordPress",
   "Shopify"
 ]
+
+// "What it is" Description paragraph
+
+export const paragraph = {
+  "The Fox Group site audit": "What the thing is, what it means.",
+  "Sounds About Right?": "What the thing is, what it means.",
+  "StudyMaxxing": "What the thing is, what it means.",
+  "Sprite Editor": "What the thing is, what it means.",
+  "Simon Game": "What the thing is, what it means.",
+  "Snake Game": "What the thing is, what it means.",
+  "Spreadsheet Clone": "What the thing is, what it means.",
+  "Image Processor": "What the thing is, what it means.",
+  "RecipeFinder": "What the thing is, what it means.",
+  "Portfolio v1": "What the thing is, what it means.",
+  "Camp Half-Blood Quiz": "What the thing is, what it means.",
+  "Ink & Ember": "What the thing is, what it means.",
+  "TINYRPG": "What the thing is, what it means.",
+  "Tower Defense": "What the thing is, what it means.",
+}
+
+// "What it learned" Description paragraph
+export const diss = {
+  "The Fox Group site audit": "What you learned from the thing.",
+  "Sounds About Right?": "What you learned from the thing.",
+  "StudyMaxxing": "What you learned from the thing.",
+  "Sprite Editor": "What you learned from the thing.",
+  "Simon Game": "What you learned from the thing.",
+  "Snake Game": "What you learned from the thing.",
+  "Spreadsheet Clone": "What you learned from the thing.",
+  "Image Processor": "What you learned from the thing.",
+  "RecipeFinder": "What you learned from the thing.",
+  "Portfolio v1": "What you learned from the thing.",
+  "Camp Half-Blood Quiz": "What you learned from the thing.",
+  "Ink & Ember": "What you learned from the thing.",
+  "TINYRPG": "What you learned from the thing.",
+  "Tower Defense": "What you learned from the thing.",
+}
+
+// Screenshot section
+export const shots = {
+  "The Fox Group site audit": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Sounds About Right?": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "StudyMaxxing": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Sprite Editor": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Simon Game": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Snake Game": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Spreadsheet Clone": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Image Processor": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "RecipeFinder": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Portfolio v1": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Camp Half-Blood Quiz": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Ink & Ember": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "TINYRPG": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ],
+  "Tower Defense": [
+    "/TINYRPG-min.png",
+    "/Ink-and-Ember-min.png",
+    "/CampHalfBloodQuiz-min.png",
+  ]
+}
+
 
 // "What I built" bullets for the template pages, keyed by project name
 export const bullets = {

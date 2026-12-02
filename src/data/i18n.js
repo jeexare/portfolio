@@ -104,9 +104,9 @@ export const translations = {
     "es": "Plataforma para un estudio de decisiones de contratación",
     "ko": "채용 의사결정 연구 플랫폼"
   },
-  "With Emma Wencel. A web app for an experiment on how AI recommendations affect hiring decisions. I helped build the platform and ran the data analysis.": {
-    "es": "Con Emma Wencel. Una aplicación web para un experimento sobre cómo las recomendaciones de IA afectan las decisiones de contratación. Ayudé a construir la plataforma y realicé el análisis de datos.",
-    "ko": "Emma Wencel과 함께. AI 추천이 채용 결정에 어떤 영향을 주는지 알아보는 실험용 웹앱이에요. 플랫폼 제작을 돕고 데이터 분석을 맡았어요."
+  "A web app for an experiment on how AI recommendations affect hiring decisions. I helped build the platform and ran the data analysis.": {
+    "es": "Una aplicación web para un experimento sobre cómo las recomendaciones de IA afectan las decisiones de contratación. Ayudé a construir la plataforma y realicé el análisis de datos.",
+    "ko": "AI 추천이 채용 결정에 어떤 영향을 주는지 알아보는 실험용 웹앱이에요. 플랫폼 제작을 돕고 데이터 분석을 맡았어요."
   },
   "Study in progress, so no results shown here.": {
     "es": "Estudio en curso, por eso no se muestran resultados.",

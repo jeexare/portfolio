@@ -5,9 +5,9 @@ const a = { color: 'var(--sage)' }
 const b = { color: 'var(--sage)', fontSize: '1.15em' }
 const D = {
   pr: {
-    en: <>Why do printers confuse <span className="hand" style={a}>everyone?</span></>,
-    es: <>¿Por qué las impresoras confunden a <span className="hand" style={a}>todo el mundo?</span></>,
-    ko: <>프린터는 왜 <span className="hand" style={a}>모두를</span> 헷갈리게 할까?</>,
+    en: <>Come back when I'm working on <span className="hand" style={a}>something</span> new</>,
+    es: <>Regresa cuando esté trabajando en<span className="hand" style={a}>algo</span> nuevo</>,
+    ko: <>... <span className="hand" style={a}>...</span> ...</>,
   },
   made: {
     en: <>Things I’ve <span className="hand" style={b}>made</span></>,

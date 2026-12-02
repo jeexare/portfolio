@@ -5,6 +5,9 @@ export default function ProjectTemplate({ slug }) {
   const x = templates[slug], t = x.theme
   const nextSlug = templateOrder[(templateOrder.indexOf(slug) + 1) % templateOrder.length]
   const next = templates[nextSlug]
+
+  console.log(x);
+
   return (
     <article id="tpl" className="pg tp on"
       style={{ '--tb': t.bg, '--ti': t.ink, '--ta': t.accent, '--hf': t.font, '--sh': t.shape }}>
@@ -22,7 +25,7 @@ export default function ProjectTemplate({ slug }) {
 
       <section className="sec"><div className="w sp">
         <h2 className="lbl">What it is</h2>
-        <div className="ph0">Template: 2–3 sentences on the problem, who it’s for, and your role.</div>
+        <div className="ph0">{x.paragraph}</div>
       </div></section>
 
       <section className="sec"><div className="w sp">
@@ -32,12 +35,12 @@ export default function ProjectTemplate({ slug }) {
 
       <section className="sec"><div className="w">
         <h2 className="lbl" style={{ marginBottom: 30 }}>Screenshots</h2>
-        <div className="shots"><div>Drop a screenshot here</div><div>Detail or mobile view</div><div>Before / after?</div></div>
+        <div className="shots">{x.shots.map((b) => <div><img src={b}></img></div>)}</div>
       </div></section>
 
       <section className="sec"><div className="w sp">
         <h2 className="lbl">What I learned</h2>
-        <div className="ph0">Template: one thing that surprised you, and what you’d change next time.</div>
+        <div className="ph0">{x.diss}</div>
       </div></section>
 
       <section className="sec"><div className="w">

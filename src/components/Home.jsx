@@ -27,7 +27,7 @@ export default function Home({ active }) {
       <ProjectGrid /></div></section>
   <Pond />
   <section className="sec deep" id="about"><div className="w sp">
-      <div><div className="portrait"><div className="dots" style={{position: 'absolute', inset: 0, borderRadius: 'inherit', opacity: '.6'}} /><span>your photo<br />goes here!</span></div>
+      <div><div className="portrait"><div className="dots" style={{position: 'absolute', inset: 0, borderRadius: 'inherit', opacity: '.6'}} /><img src="Portfolio.png"></img></div>
         <p className="eyebrow">{tr("Toolbox")}</p><Skills /></div>
       <div><h2 className="h2b" style={{marginBottom: 30}}><Bi k="long" /></h2>
         <p className="pull">{tr("I like the place where software meets people: how they misread things, get stuck, and quietly give up.")}</p>
