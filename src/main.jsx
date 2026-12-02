@@ -1,7 +1,10 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import App from './App';
+import { createRoot } from 'react-dom/client'
+import './styles/global.css'
+import App from './App'
+import { SettingsProvider } from './context/Settings'
 
-// import './style.css'; // Or your existing CSS file path
-
-ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+createRoot(document.getElementById('root')).render(
+  <SettingsProvider>
+    <App />
+  </SettingsProvider>
+)
