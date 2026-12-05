@@ -1,42 +1,37 @@
-"use client";
+import { useEffect } from 'react'
+import useHashRoute from './hooks/useHashRoute'
+import useCursorFx from './hooks/useCursorFx'
+import { useSettings } from './context/Settings'
+import { templates } from './data/templates'
+import Home from './components/Home'
+import StudyRoom from './components/StudyRoom'
+import HiringStudy from './components/HiringStudy'
+import SetVis from './components/SetVis'
+import ProjectTemplate from './components/ProjectTemplate'
+import Controls from './components/Controls'
 
-import { useState, useEffect, useRef } from "react";
-
-// import { Analytics } from "@vercel/analytics/next"
-import Header from "/components/Header.jsx";
-import Layout from "/components/Layout.jsx";
-import Overlay from "/components/Overlay.jsx";
-// import { SpeedInsights } from "@vercel/speed-insights/next";
+const featured = { 'study-room': StudyRoom, 'hiring-study': HiringStudy, 'set-vis': SetVis }
 
 export default function App() {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [showLogo, setShowLogo] = useState(false);
-  const heroRef = useRef(null);
+  const route = useHashRoute()
+  const { fx } = useSettings()
+  const Featured = featured[route]
+  const isTpl = !Featured && !!templates[route]
+  const isHome = !Featured && !isTpl
+  useCursorFx(fx)
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => setShowLogo(!entry.isIntersecting),
-      { threshold: 0.9 }
-    );
-
-    if (heroRef.current) observer.observe(heroRef.current);
-
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    document.body.style.overflow = menuOpen ? 'hidden' : '';
-    return () => (document.body.style.overflow = '');
-  }, [menuOpen]);
-
+    const el = isHome && route && document.getElementById(route)
+    if (el) el.scrollIntoView(); else window.scrollTo(0, 0)
+  }, [route, isHome])
 
   return (
-    <div>
-      <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} showLogo={showLogo}  />
-      {menuOpen && <Overlay />}
-      <Layout heroRef={heroRef} showLogo={showLogo}  />
-      {/* <Analytics />
-      <SpeedInsights /> */}
-    </div>
-  );
+    <>
+      <a href="#" className="back" style={{ visibility: isHome ? 'hidden' : 'visible' }}>← Gaby</a>
+      <Home active={isHome} />
+      {Featured && <Featured />}
+      {isTpl && <ProjectTemplate slug={route} />}
+      <Controls />
+    </>
+  )
 }
