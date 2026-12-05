@@ -44,8 +44,8 @@ export default function ProjectTemplate({ slug }) {
       </div></section>
 
       <section className="sec"><div className="w">
-        <a className="tbtn f" href="#" data-none="1">GitHub (add link)</a>
-        <a className="tbtn" href="#" data-none="1">Live demo (add link)</a>
+        <a className="tbtn f" href={x.git} data-none="1">GitHub (add link)</a>
+        <a className="tbtn" href={x.demo} data-none="1">Live demo (add link)</a>
         <a className="tbtn" href={'#' + nextSlug}>Next: {next.name} →</a>
       </div></section>
     </article>

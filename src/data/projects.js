@@ -2,14 +2,14 @@
 // A project WITH a "slug" has a hand-designed page (see components/StudyRoom etc).
 // A project WITHOUT one gets an auto template page (components/ProjectTemplate.jsx).
 export const projects = [
-  {
-    "name": "Booking a study room",
-    "stack": "UX · Figma · research",
-    "date": "2026",
-    "kind": "ux",
-    "slug": "study-room",
-    "desc": "Audit, interviews and a mobile-first redesign of the library booking flow."
-  },
+  // {
+  //   "name": "Booking a study room",
+  //   "stack": "UX · Figma · research",
+  //   "date": "2026",
+  //   "kind": "ux",
+  //   "slug": "study-room",
+  //   "desc": "Audit, interviews and a mobile-first redesign of the library booking flow."
+  // },
     // {
     //     "name": "AI hiring decision study",
     //     "stack": "React · TypeScript · Retool",
@@ -40,55 +40,55 @@ export const projects = [
 //     "kind": "research",
 //     "desc": "Does how people rate their own hearing predict cognition as well as an audiogram?"
 //   },
-  {
-    "name": "StudyMaxxing",
-    "stack": "C++ · Qt · Box2D",
-    "date": "Apr 2026",
-    "kind": "code",
-    "desc": "Team of six built an app for learning MIPS assembly: lessons, quizzes, saved streaks and XP, physics-based quizzes."
-  },
-  {
-    "name": "Sprite Editor",
-    "stack": "C++ · Qt",
-    "date": "Mar 2026",
-    "kind": "code",
-    "desc": "Pixel-art tool with real-time rendering. MVC, team of six, shipped on deadline."
-  },
-  {
-    "name": "Simon Game",
-    "stack": "C++ · Qt",
-    "date": "Feb 2026",
-    "kind": "code",
-    "desc": "The memory classic with audio-visual feedback."
-  },
-  {
-    "name": "Snake Game",
-    "stack": "C# · Blazor · TCP · MySQL",
-    "date": "Nov 2025",
-    "kind": "code",
-    "desc": "Multiplayer Snake with a custom server for concurrent clients and saved stats."
-  },
-  {
-    "name": "Spreadsheet Clone",
-    "stack": "C# · Blazor",
-    "date": "Oct 2025",
-    "kind": "code",
-    "desc": "Formulas, cell dependencies and saved state."
-  },
-  {
-    "name": "Image Processor",
-    "stack": "Python · NumPy · Tkinter",
-    "date": "Nov 2025",
-    "kind": "code",
-    "desc": "Pixel-level filters and transforms with a GUI."
-  },
-  {
-    "name": "RecipeFinder",
-    "stack": "Kotlin · Android",
-    "date": "Aug 2025",
-    "kind": "code",
-    "desc": "Android app that pulls recipes from the Spoonacular API."
-  },
+  // {
+  //   "name": "StudyMaxxing",
+  //   "stack": "C++ · Qt · Box2D",
+  //   "date": "Apr 2026",
+  //   "kind": "code",
+  //   "desc": "Team of six built an app for learning MIPS assembly: lessons, quizzes, saved streaks and XP, physics-based quizzes."
+  // },
+  // {
+  //   "name": "Sprite Editor",
+  //   "stack": "C++ · Qt",
+  //   "date": "Mar 2026",
+  //   "kind": "code",
+  //   "desc": "Pixel-art tool with real-time rendering. MVC, team of six, shipped on deadline."
+  // },
+  // {
+  //   "name": "Simon Game",
+  //   "stack": "C++ · Qt",
+  //   "date": "Feb 2026",
+  //   "kind": "code",
+  //   "desc": "The memory classic with audio-visual feedback."
+  // },
+  // {
+  //   "name": "Snake Game",
+  //   "stack": "C# · Blazor · TCP · MySQL",
+  //   "date": "Nov 2025",
+  //   "kind": "code",
+  //   "desc": "Multiplayer Snake with a custom server for concurrent clients and saved stats."
+  // },
+  // {
+  //   "name": "Spreadsheet Clone",
+  //   "stack": "C# · Blazor",
+  //   "date": "Oct 2025",
+  //   "kind": "code",
+  //   "desc": "Formulas, cell dependencies and saved state."
+  // },
+  // {
+  //   "name": "Image Processor",
+  //   "stack": "Python · NumPy · Tkinter",
+  //   "date": "Nov 2025",
+  //   "kind": "code",
+  //   "desc": "Pixel-level filters and transforms with a GUI."
+  // },
+  // {
+  //   "name": "RecipeFinder",
+  //   "stack": "Kotlin · Android",
+  //   "date": "Aug 2025",
+  //   "kind": "code",
+  //   "desc": "Android app that pulls recipes from the Spoonacular API."
+  // },
 //   {
 //     "name": "Portfolio v1",
 //     "stack": "React · Next.js · Tailwind",
@@ -110,19 +110,19 @@ export const projects = [
 //     "kind": "code",
 //     "desc": "A fictional business site with custom graphics."
 //   },
-  {
-    "name": "TINYRPG",
-    "stack": "HTML · CSS · JS · PHP",
-    "date": "2023",
-    "kind": "code",
-    "desc": "Sci-fi, time-travel roleplay site with custom Photoshop art."
-  },
+  // {
+  //   "name": "TINYRPG",
+  //   "stack": "HTML · CSS · JS · PHP",
+  //   "date": "2023",
+  //   "kind": "code",
+  //   "desc": "Sci-fi, time-travel roleplay site with custom Photoshop art."
+  // },
   {
     "name": "Tower Defense",
     "stack": "Java · Swing",
     "date": "2022",
     "kind": "code",
-    "desc": "Levels, tower upgrades and enemy waves."
+    "desc": "Levels, tower upgrades and enemy waves ~"
   }
 ]
 
@@ -216,6 +216,42 @@ export const diss = {
   "Ink & Ember": "What you learned from the thing.",
   "TINYRPG": "What you learned from the thing.",
   "Tower Defense": "What you learned from the thing.",
+}
+
+// Github link
+export const git = {
+  "The Fox Group site audit": "https://www.google.com/",
+  "Sounds About Right?": "https://www.google.com/",
+  "StudyMaxxing": "https://www.google.com/",
+  "Sprite Editor": "https://www.google.com/",
+  "Simon Game": "https://www.google.com/",
+  "Snake Game": "https://www.google.com/",
+  "Spreadsheet Clone": "https://www.google.com/",
+  "Image Processor": "https://www.google.com/",
+  "RecipeFinder": "https://www.google.com/",
+  "Portfolio v1": "https://www.google.com/",
+  "Camp Half-Blood Quiz": "https://www.google.com/",
+  "Ink & Ember": "https://www.google.com/",
+  "TINYRPG": "https://www.google.com/",
+  "Tower Defense": "https://www.google.com/",
+}
+
+// Demo link
+export const demo = {
+  "The Fox Group site audit": "https://www.google.com/",
+  "Sounds About Right?": "https://www.google.com/",
+  "StudyMaxxing": "https://www.google.com/",
+  "Sprite Editor": "https://www.google.com/",
+  "Simon Game": "https://www.google.com/",
+  "Snake Game": "https://www.google.com/",
+  "Spreadsheet Clone": "https://www.google.com/",
+  "Image Processor": "https://www.google.com/",
+  "RecipeFinder": "https://www.google.com/",
+  "Portfolio v1": "https://www.google.com/",
+  "Camp Half-Blood Quiz": "https://www.google.com/",
+  "Ink & Ember": "https://www.google.com/",
+  "TINYRPG": "https://www.google.com/",
+  "Tower Defense": "https://www.google.com/",
 }
 
 // Screenshot section
