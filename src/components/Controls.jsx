@@ -8,9 +8,11 @@ export default function Controls() {
       <button aria-label="Switch light or dark mode" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
         {theme === 'dark' ? '☀' : '☾'}
       </button>
-      {[['en', 'EN'], ['es', 'ES'], ['ko', '한']].map(([k, l]) => (
+      {[['en', 'EN'], ['es', 'ES']].map(([k, l]) => (
         <button key={k} aria-pressed={lang === k} onClick={() => setLang(k)}>{l}</button>
       ))}
     </div>
   )
 }
+
+// ['ko', '한']

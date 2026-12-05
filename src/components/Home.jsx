@@ -30,8 +30,8 @@ export default function Home({ active }) {
       <div><div className="portrait"><div className="dots" style={{position: 'absolute', inset: 0, borderRadius: 'inherit', opacity: '.6'}} /><img src="Portfolio.png"></img></div>
         <p className="eyebrow">{tr("Toolbox")}</p><Skills /></div>
       <div><h2 className="h2b" style={{marginBottom: 30}}><Bi k="long" /></h2>
-        <p className="pull">{tr("I like the place where software meets people: how they misread things, get stuck, and quietly give up.")}</p>
-        <p style={{maxWidth: '56ch'}}>{tr("CS student at the University of Utah, psychology minor, certificates in Data Science and Human Factors. Dean’s List four semesters. Outside the screen: first chair cello, swim team, DECA president, and two years teaching English and Spanish to people in my community.")}</p>
+        <p className="pull">{tr("I like the place where software and people meet.")}</p>
+        <p style={{maxWidth: '56ch'}}>{tr("CS student at the University of Utah, psychology minor, certificates in Data Science and Human Factors. Dean’s List for five semesters. Outside the screen: cellist, swimmer, poet, and two years teaching English and Spanish to people in my community.")}</p>
         <p style={{margin: '22px 0 40px'}}><a href="mailto:hgrubiof@gmail.com">hgrubiof@gmail.com</a> · <a href="https://linkedin.com/in/hgrubio/">LinkedIn</a> · <a href="https://github.com/jeexare">GitHub</a></p>
         <p className="eyebrow">{tr("Where I’ve worked")}</p><Experience />
         <p style={{fontSize: 14, color: 'var(--mute)', marginTop: 30}}>Certs: CodePath Cybersecurity and Android, Microsoft Office Specialist, CTE (Web Dev, CS Principles). COMPU Leaders Scholarship.</p></div></div></section>
