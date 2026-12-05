@@ -20,7 +20,9 @@ export default function ProjectTemplate({ slug }) {
             {x.stack.split(' · ').map((c) => <span key={c}>{c}</span>)}
           </div>
         </div>
-        <div className="tart" style={{ background: `${t.pattern},${t.accent}` }} />
+        <div className="tart" style={{ background: `${t.pattern},${t.accent}` }}>
+        <img src={x.icon}></img>
+        </div>
       </div></div>
 
       <section className="sec"><div className="w sp">

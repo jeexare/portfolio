@@ -972,6 +972,14 @@ nav b {
     border: 3px solid var(--ti)
 }
 
+.tart img {
+    position: absolute;
+    width: fit-content;
+    height: 100%;
+    top: -100px;
+    right: -100px;
+}
+
 .tp .chips span {
     border-color: currentColor
 }
@@ -981,7 +989,8 @@ nav b {
     border-radius: 14px;
     padding: 22px;
     opacity: .85;
-    max-width: 50ch
+    max-width: 50ch;
+    white-space: pre-line;
 }
 
 .bl {

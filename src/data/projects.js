@@ -118,7 +118,7 @@ export const projects = [
   //   "desc": "Sci-fi, time-travel roleplay site with custom Photoshop art."
   // },
   {
-    "name": "Tower Defense",
+    "name": "Fairy Adventure Tower Defense",
     "stack": "Java · Swing",
     "date": "2022",
     "kind": "code",
@@ -197,7 +197,7 @@ export const paragraph = {
   "Camp Half-Blood Quiz": "What the thing is, what it means.",
   "Ink & Ember": "What the thing is, what it means.",
   "TINYRPG": "What the thing is, what it means.",
-  "Tower Defense": "What the thing is, what it means.",
+  "Fairy Adventure Tower Defense": "Inspired by Peter Pan, Fairy Adventure is a Java tower defense game where players protect a winding river from waves of increasingly troublesome enemies. Recruit fairies, spend your hard-earned coins wisely, and keep Captain Hook (and his friends) from reaching the end of the path!",
 }
 
 // "What it learned" Description paragraph
@@ -215,7 +215,7 @@ export const diss = {
   "Camp Half-Blood Quiz": "What you learned from the thing.",
   "Ink & Ember": "What you learned from the thing.",
   "TINYRPG": "What you learned from the thing.",
-  "Tower Defense": "What you learned from the thing.",
+  "Fairy Adventure Tower Defense": "This was one of my first big projects in computer science, and my introduction to making different parts of a program work together as one interactive experience. \n\n I got hands-on experience with object-oriented design, inheritance, interfaces, game loops, rendering, user input, and managing game state. I also learned that making something look simple and intuitive can take just as much thought as making it work. \n\n Most importantly, I got to combine programming with some fun designing and build something that people could actually play!",
 }
 
 // Github link
@@ -233,7 +233,7 @@ export const git = {
   "Camp Half-Blood Quiz": "https://www.google.com/",
   "Ink & Ember": "https://www.google.com/",
   "TINYRPG": "https://www.google.com/",
-  "Tower Defense": "https://www.google.com/",
+  "Fairy Adventure Tower Defense": "https://github.com/jeexare/tower-defense",
 }
 
 // Demo link
@@ -251,7 +251,25 @@ export const demo = {
   "Camp Half-Blood Quiz": "https://www.google.com/",
   "Ink & Ember": "https://www.google.com/",
   "TINYRPG": "https://www.google.com/",
-  "Tower Defense": "https://www.google.com/",
+  "Fairy Adventure Tower Defense": "https://github.com/jeexare/tower-defense/blob/main/LiveDemo.gif",
+}
+
+// Icon for tart
+export const icon = {
+  "The Fox Group site audit": "/BigTink.png",
+  "Sounds About Right?": "/BigTink.png",
+  "StudyMaxxing": "/BigTink.png",
+  "Sprite Editor": "/BigTink.png",
+  "Simon Game": "/BigTink.png",
+  "Snake Game": "/BigTink.png",
+  "Spreadsheet Clone": "/BigTink.png",
+  "Image Processor": "/BigTink.png",
+  "RecipeFinder": "/BigTink.png",
+  "Portfolio v1": "/BigTink.png",
+  "Camp Half-Blood Quiz": "/BigTink.png",
+  "Ink & Ember": "/BigTink.png",
+  "TINYRPG": "/BigTink.png",
+  "Fairy Adventure Tower Defense": "/BigTink.webp",
 }
 
 // Screenshot section
@@ -321,10 +339,10 @@ export const shots = {
     "/Ink-and-Ember-min.png",
     "/CampHalfBloodQuiz-min.png",
   ],
-  "Tower Defense": [
-    "/TINYRPG-min.png",
-    "/Ink-and-Ember-min.png",
-    "/CampHalfBloodQuiz-min.png",
+  "Fairy Adventure Tower Defense": [
+    "/TowerDefenseLiveDemo.gif",
+    "/TowerDefenseMenu.png",
+    "/TowerDefenseMap.png",
   ]
 }
 
@@ -390,9 +408,12 @@ export const bullets = {
     "Sci-fi, time-travel roleplay environment in HTML, CSS, JavaScript and PHP.",
     "All custom graphics made in Photoshop, with interactive UI for the community."
   ],
-  "Tower Defense": [
-    "Java and Swing game with multiple levels, tower upgrades and enemy waves.",
-    "Graphics in Photoshop and Illustrator, object-oriented architecture."
+  "Fairy Adventure Tower Defense": [
+    "Four enemy types, from pirate ships and crocodiles to Wendy Darling and Captain Hook.",
+    "A coin and scoring system that rewards defeated enemies and lets players invest in more powerful towers.",
+    "A winding river path, moving enemies, interactive tower placement, and increasingly challenging enemy waves.",
+    "Custom graphics made with Photoshop and Illustrator, plus sound effects for attacks, achievements, and game-over moments.",
+    "Java, Swing, AWT, object-oriented programming, and a whole lot of coordinating moving pieces."
   ]
 }
 
