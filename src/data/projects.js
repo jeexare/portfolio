@@ -118,6 +118,14 @@ export const projects = [
   //   "desc": "Sci-fi, time-travel roleplay site with custom Photoshop art."
   // },
   {
+    "name": "PantryPlate",
+    "stack": "C# · MAUI",
+    "date": "2026",
+    "kind": "code",
+    "slug": "pantry-plate",
+    "desc": "Recipes, pantry and plans in one place!"
+  },
+    {
     "name": "Fairy Adventure Tower Defense",
     "stack": "Java · Swing",
     "date": "2022",

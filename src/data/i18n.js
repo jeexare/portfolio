@@ -21,15 +21,15 @@ export const translations = {
     // "ko": "소개"
   },
   "See my SWE projects": {
-    "es": "Ver mis proyectos de software",
+    "es": "Ve mis proyectos de software",
     // "ko": "소프트웨어 프로젝트 보기"
   },
   "Read my Case Studies": {
-    "es": "Leer mis casos de estudio",
+    "es": "Lee mis casos de estudio",
     // "ko": "사례 연구 읽기"
   },
   "psst, there’s more below ↓": {
-    "es": "psst, hay más abajo ↓",
+    "es": "psst, hay más cositas abajo ↓",
     // "ko": "쉿, 아래에 더 있어요 ↓"
   },
   "UX Design ✦ Software Engineering ✦ Human Factors ✦ Research ✦ Accessibility": {
