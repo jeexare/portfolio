@@ -6,8 +6,6 @@ export default function ProjectTemplate({ slug }) {
   const nextSlug = templateOrder[(templateOrder.indexOf(slug) + 1) % templateOrder.length]
   const next = templates[nextSlug]
 
-  console.log(x);
-
   return (
     <article id="tpl" className="pg tp on"
       style={{ '--tb': t.bg, '--ti': t.ink, '--ta': t.accent, '--hf': t.font, '--sh': t.shape }}>
