@@ -11,12 +11,12 @@ const D = {
   },
   made: {
     en: <>Things I’ve <span className="hand" style={b}>made</span></>,
-    es: <>Cosas que he <span className="hand" style={b}>hecho</span></>,
+    es: <>Cositas que he <span className="hand" style={b}>hecho</span></>,
     ko: <>내가 <span className="hand" style={b}>만든</span> 것들</>,
   },
   long: {
     en: <>The <span className="hand" style={b}>longer</span> story</>,
-    es: <>La historia <span className="hand" style={b}>larga</span></>,
+    es: <>Lo que quieres <span className="hand" style={b}>saber</span></>,
     ko: <>조금 더 <span className="hand" style={b}>긴</span> 이야기</>,
   },
 }
