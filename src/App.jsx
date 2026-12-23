@@ -5,12 +5,13 @@ import { useSettings } from './context/Settings'
 import { templates } from './data/templates'
 import Home from './components/Home'
 import StudyRoom from './components/StudyRoom'
+import PantryPlate from './components/PantryPlate'
 import HiringStudy from './components/HiringStudy'
 import SetVis from './components/SetVis'
 import ProjectTemplate from './components/ProjectTemplate'
 import Controls from './components/Controls'
 
-const featured = { 'study-room': StudyRoom, 'hiring-study': HiringStudy, 'set-vis': SetVis }
+const featured = { 'pantry-plate': PantryPlate, 'study-room': StudyRoom, 'hiring-study': HiringStudy, 'set-vis': SetVis }
 
 export default function App() {
   const route = useHashRoute()
